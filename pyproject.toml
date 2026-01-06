@@ -9,7 +9,8 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "django (>=5.0,<6.0)",
-    "python-dotenv (>=1.2.1,<2.0.0)"
+    "python-dotenv (>=1.2.1,<2.0.0)",
+    "ruff (>=0.14.10,<0.15.0)"
 ]
 
 [build-system]
@@ -44,7 +45,13 @@ exclude = [
 select = ["E", "F", "I"]
 ignore = ["E501"]
 
+[tool.ruff.lint.isort]
+known-first-party = ["apps", "config"]
+
 [tool.poetry]
 package-mode = false
 
+
+[tool.poetry.group.dev.dependencies]
+ruff = "^0.14.10"
 
