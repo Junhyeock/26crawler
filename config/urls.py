@@ -17,7 +17,10 @@ Including another URLconf
 
 from django.contrib import admin
 from django.urls import path
+from apps.positions.views.position_list_api import PositionListAPIView
 
 urlpatterns = [
     path("admin/", admin.site.urls),
+    path("positions/", PositionListAPIView.as_view()),
+    path("positions/<int:position_id>/", PositionListAPIView.as_view()),
 ]
