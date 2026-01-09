@@ -1,5 +1,7 @@
 from rest_framework import serializers
+
 from apps.positions.models import Position
+
 
 class PositionSerializer(serializers.ModelSerializer):
 	class Meta:
