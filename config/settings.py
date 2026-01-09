@@ -44,6 +44,7 @@ INSTALLED_APPS = [
     "apps.positions",
     "apps.skills",
     "apps.core",
+    "rest_framework",
 ]
 
 MIDDLEWARE = [
